@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Update Ticket</title>
+    <style>
+        body { font-family: Arial; background: #f3f7fa; text-align: center; }
+        form { background: white; display: inline-block; padding: 25px; margin-top: 40px;
+               border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+        input, select { margin: 8px; padding: 10px; width: 250px; }
+        button { background: #f39c12; color: white; padding: 10px 20px; border: none; border-radius: 6px; cursor: pointer; }
+        button:hover { background: #d68910; }
+    </style>
+</head>
+<body>
+    <h1>🔄 Update Ticket Status</h1>
+    <form method="post">
+        <input type="text" name="seat_number" placeholder="Seat Number to Update" required><br>
+        <select name="status" required>
+            <option>Confirmed</option>
+            <option>Cancelled</option>
+            <option>Pending</option>
+        </select><br>
+        <button type="submit">Update</button>
+    </form>
+</body>
+</html>

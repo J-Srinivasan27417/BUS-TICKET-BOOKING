@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>🚌 Bus Ticket Dashboard</title>
+    <style>
+        body { font-family: Arial; background: #f3f7fa; margin: 0; }
+        header { background: #0078d7; color: white; padding: 15px; text-align: center; }
+        nav { background: #0a4275; text-align: center; padding: 10px; }
+        nav a { color: white; margin: 10px; text-decoration: none; padding: 8px 15px;
+            background: #2196f3; border-radius: 6px; }
+        nav a:hover { background: #005bb5; }
+        table { width: 90%; margin: 30px auto; border-collapse: collapse;
+            background: white; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: center; }
+        th { background: #0078d7; color: white; }
+        tr:hover { background-color: #e3f2fd; }
+    </style>
+</head>
+<body>
+    <header><h1>🚌 Bus Ticket Management Dashboard</h1></header>
+    <nav>
+        <a href="/insert">➕ Insert Ticket</a>
+        <a href="/update">🔄 Update Ticket</a>
+        <a href="/delete">🗑️ Delete Ticket</a>
+    </nav>
+    <table>
+        <tr>
+            <th>Passenger Name</th>
+            <th>Bus Number</th>
+            <th>Source</th>
+            <th>Destination</th>
+            <th>Date of Journey</th>
+            <th>Seat Number</th>
+            <th>Status</th>
+        </tr>
+        {% for t in tickets %}
+        <tr>
+            <td>{{t[0]}}</td>
+            <td>{{t[1]}}</td>
+            <td>{{t[2]}}</td>
+            <td>{{t[3]}}</td>
+            <td>{{t[4]}}</td>
+            <td>{{t[5]}}</td>
+            <td>{{t[6]}}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>

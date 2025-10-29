@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Insert Ticket</title>
+    <style>
+        body { font-family: Arial; background: #f3f7fa; text-align: center; }
+        form { background: white; display: inline-block; padding: 25px; margin-top: 40px;
+               border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+        input, select { margin: 8px; padding: 10px; width: 250px; }
+        button { background: #0078d7; color: white; padding: 10px 20px; border: none; border-radius: 6px; cursor: pointer; }
+        button:hover { background: #005bb5; }
+    </style>
+</head>
+<body>
+    <h1>➕ Insert New Ticket</h1>
+    <form method="post">
+        <input type="text" name="passenger_name" placeholder="Passenger Name" required><br>
+        <input type="text" name="bus_number" placeholder="Bus Number" required><br>
+        <input type="text" name="source" placeholder="Source" required><br>
+        <input type="text" name="destination" placeholder="Destination" required><br>
+        <input type="date" name="date_of_journey" required><br>
+        <input type="text" name="seat_number" placeholder="Seat Number" required><br>
+        <select name="status" required>
+            <option>Confirmed</option>
+            <option>Cancelled</option>
+            <option>Pending</option>
+        </select><br>
+        <button type="submit">Book Ticket</button>
+    </form>
+</body>
+</html>
